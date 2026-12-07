@@ -1,0 +1,17 @@
+CREATE TABLE departments(department_id TEXT PRIMARY KEY,department_name TEXT,annual_budget_inr REAL);
+CREATE TABLE locations(location_id TEXT PRIMARY KEY,location_name TEXT,city TEXT);
+CREATE TABLE suppliers(supplier_id TEXT PRIMARY KEY,supplier_name TEXT,city TEXT,email TEXT,phone TEXT,active TEXT);
+CREATE TABLE items(item_id TEXT PRIMARY KEY,item_name TEXT,category TEXT,uom TEXT,reorder_level INTEGER,unit_cost_inr REAL,department_id TEXT REFERENCES departments,location_id TEXT REFERENCES locations);
+CREATE TABLE requisitions(requisition_id TEXT PRIMARY KEY,requisition_date TEXT,department_id TEXT REFERENCES departments,item_id TEXT REFERENCES items,quantity INTEGER,status TEXT,requested_by TEXT);
+CREATE TABLE quotations(quotation_id TEXT PRIMARY KEY,requisition_id TEXT REFERENCES requisitions,supplier_id TEXT REFERENCES suppliers,quoted_unit_price_inr REAL,quoted_date TEXT,valid_until TEXT,delivery_days INTEGER);
+CREATE TABLE purchase_orders(po_id TEXT PRIMARY KEY,requisition_id TEXT REFERENCES requisitions,supplier_id TEXT REFERENCES suppliers,department_id TEXT REFERENCES departments,order_date TEXT,expected_date TEXT,status TEXT,tax_rate REAL);
+CREATE TABLE po_lines(po_line_id TEXT PRIMARY KEY,po_id TEXT REFERENCES purchase_orders,item_id TEXT REFERENCES items,quantity_ordered INTEGER,unit_price_inr REAL,tax_rate REAL);
+CREATE TABLE goods_receipts(grn_id TEXT PRIMARY KEY,po_id TEXT REFERENCES purchase_orders,receipt_date TEXT,received_by TEXT,inspection_status TEXT,invoice_no TEXT);
+CREATE TABLE inspections(inspection_id TEXT PRIMARY KEY,grn_id TEXT REFERENCES goods_receipts,result TEXT,accepted_qty INTEGER,rejected_qty INTEGER,remarks TEXT);
+CREATE TABLE stock_transactions(transaction_id TEXT PRIMARY KEY,item_id TEXT REFERENCES items,location_id TEXT REFERENCES locations,transaction_date TEXT,transaction_type TEXT,quantity INTEGER,reference TEXT);
+CREATE TABLE assets(asset_id TEXT PRIMARY KEY,asset_name TEXT,item_id TEXT REFERENCES items,location_id TEXT REFERENCES locations,department_id TEXT REFERENCES departments,acquisition_date TEXT,asset_value_inr REAL,status TEXT);
+CREATE TABLE stock_verifications(verification_id TEXT PRIMARY KEY,item_id TEXT REFERENCES items,location_id TEXT REFERENCES locations,verification_date TEXT,book_qty INTEGER,physical_qty INTEGER,verified_by TEXT);
+CREATE TABLE purchase_returns(return_id TEXT PRIMARY KEY,po_id TEXT REFERENCES purchase_orders,supplier_id TEXT REFERENCES suppliers,item_id TEXT REFERENCES items,return_date TEXT,quantity INTEGER,reason TEXT);
+CREATE INDEX idx_tx_item_date ON stock_transactions(item_id,transaction_date);
+CREATE INDEX idx_po_status_date ON purchase_orders(status,expected_date);
+CREATE INDEX idx_quote_supplier ON quotations(supplier_id);
