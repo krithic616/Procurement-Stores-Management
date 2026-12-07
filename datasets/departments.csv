@@ -1,0 +1,9 @@
+﻿department_id,department_name,annual_budget_inr
+D01,Administration,2900000
+D02,Electronics Laboratory,2150000
+D03,Optics Laboratory,4000000
+D04,Computing,1600000
+D05,Facilities,2400000
+D06,Library,2500000
+D07,Research Support,4650000
+D08,Safety Office,3950000
