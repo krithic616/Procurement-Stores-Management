@@ -1,0 +1,11 @@
+erDiagram
+ DEPARTMENTS ||--o{ ITEMS : owns
+ LOCATIONS ||--o{ ITEMS : stores
+ ITEMS ||--o{ STOCK_TRANSACTIONS : moves
+ SUPPLIERS ||--o{ QUOTATIONS : submits
+ REQUISITIONS ||--o{ QUOTATIONS : receives
+ REQUISITIONS ||--o{ PURCHASE_ORDERS : authorizes
+ PURCHASE_ORDERS ||--|{ PO_LINES : contains
+ PURCHASE_ORDERS ||--o{ GOODS_RECEIPTS : receives
+ GOODS_RECEIPTS ||--o{ INSPECTIONS : inspected
+ ITEMS ||--o{ ASSETS : tracked_as
