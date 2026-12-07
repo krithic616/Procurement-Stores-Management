@@ -1,0 +1,301 @@
+﻿asset_id,asset_name,item_id,location_id,department_id,acquisition_date,asset_value_inr,status
+AS0001,Safety equipment asset 001,I0054,L02,D06,2025-01-04,260365.9,Retired
+AS0002,Computer equipment asset 002,I0340,L01,D05,2025-09-08,2334672.81,Under maintenance
+AS0003,Safety equipment asset 003,I0498,L02,D04,2025-11-08,1924063.06,Retired
+AS0004,General office supplies asset 004,I0333,L05,D02,2025-11-17,2197968.29,Retired
+AS0005,Scientific instruments asset 005,I0061,L01,D02,2025-11-02,2509039.11,In service
+AS0006,Furniture asset 006,I0313,L03,D06,2025-04-08,2408413.08,In service
+AS0007,Safety equipment asset 007,I0394,L04,D06,2025-11-14,1529310.34,Under maintenance
+AS0008,Office stationery asset 008,I0269,L02,D01,2025-07-19,2529197.38,In service
+AS0009,Electrical supplies asset 009,I0430,L02,D06,2025-11-30,2937221.94,In service
+AS0010,Electrical supplies asset 010,I0354,L01,D06,2025-07-14,2403051.27,Under maintenance
+AS0011,Furniture asset 011,I0119,L04,D05,2025-10-21,820777.11,In service
+AS0012,Maintenance materials asset 012,I0096,L04,D03,2025-05-18,2115173.34,Under maintenance
+AS0013,Electronic components asset 013,I0495,L03,D04,2025-01-02,2388286.44,Under maintenance
+AS0014,Scientific instruments asset 014,I0421,L02,D07,2025-07-19,1011212.28,Under maintenance
+AS0015,Electrical supplies asset 015,I0041,L04,D02,2025-03-31,1047582.5,Under maintenance
+AS0016,Safety equipment asset 016,I0157,L04,D03,2025-11-01,1945338.83,Retired
+AS0017,Office stationery asset 017,I0091,L04,D02,2025-06-13,2627929.92,In service
+AS0018,Electrical supplies asset 018,I0051,L04,D02,2025-04-02,2413984.09,Under maintenance
+AS0019,Electrical supplies asset 019,I0123,L01,D02,2025-05-19,1725320.13,In service
+AS0020,Office stationery asset 020,I0372,L01,D08,2025-09-26,64415.42,Retired
+AS0021,Laboratory consumables asset 021,I0228,L04,D07,2025-12-31,2591106.38,Retired
+AS0022,Furniture asset 022,I0173,L04,D02,2025-04-01,289446.95,In service
+AS0023,Computer equipment asset 023,I0280,L04,D02,2025-05-06,2385442.29,In service
+AS0024,Electrical supplies asset 024,I0454,L02,D07,2025-01-25,1159097.63,Retired
+AS0025,Office stationery asset 025,I0094,L04,D04,2025-03-07,132082.01,Retired
+AS0026,General office supplies asset 026,I0212,L04,D06,2025-07-20,2179886.61,Under maintenance
+AS0027,Safety equipment asset 027,I0259,L05,D07,2025-12-19,652862.03,In service
+AS0028,Electrical supplies asset 028,I0259,L01,D02,2025-04-09,938645.77,In service
+AS0029,General office supplies asset 029,I0498,L03,D06,2025-02-18,2349134.02,In service
+AS0030,Safety equipment asset 030,I0298,L01,D03,2025-02-10,2653017.65,Under maintenance
+AS0031,Office stationery asset 031,I0160,L05,D06,2025-02-17,1936579.95,Under maintenance
+AS0032,Electronic components asset 032,I0178,L03,D04,2025-03-08,2226487.88,Retired
+AS0033,General office supplies asset 033,I0027,L04,D05,2025-09-10,2826316.92,In service
+AS0034,Electronic components asset 034,I0102,L03,D04,2025-09-11,1836321.26,In service
+AS0035,Maintenance materials asset 035,I0423,L03,D01,2025-12-20,2013780.66,In service
+AS0036,Safety equipment asset 036,I0338,L01,D02,2025-11-17,2343298.01,In service
+AS0037,Laboratory consumables asset 037,I0149,L01,D05,2025-09-30,2497446.65,Retired
+AS0038,Furniture asset 038,I0115,L03,D08,2025-08-27,154927.59,In service
+AS0039,Electronic components asset 039,I0106,L04,D06,2025-01-25,633385.61,In service
+AS0040,Scientific instruments asset 040,I0007,L02,D07,2025-02-07,161867.32,In service
+AS0041,Laboratory consumables asset 041,I0206,L01,D08,2025-06-20,2796648.57,Retired
+AS0042,General office supplies asset 042,I0112,L05,D07,2025-12-14,837368.89,Under maintenance
+AS0043,Safety equipment asset 043,I0193,L02,D02,2025-08-20,1711390.48,Under maintenance
+AS0044,Office stationery asset 044,I0414,L04,D04,2025-06-22,1470731.19,Under maintenance
+AS0045,Safety equipment asset 045,I0484,L04,D08,2025-01-22,140875.4,Retired
+AS0046,Electrical supplies asset 046,I0161,L05,D01,2025-06-21,1753817.23,Retired
+AS0047,Safety equipment asset 047,I0245,L03,D08,2025-07-03,2639721.16,Retired
+AS0048,Scientific instruments asset 048,I0201,L01,D05,2025-09-05,862061.17,Retired
+AS0049,Electrical supplies asset 049,I0366,L02,D06,2025-04-15,1032014.34,In service
+AS0050,Laboratory consumables asset 050,I0167,L03,D05,2025-02-14,378910.8,In service
+AS0051,Laboratory consumables asset 051,I0286,L02,D02,2025-08-22,2119931.26,In service
+AS0052,Scientific instruments asset 052,I0405,L04,D08,2025-03-15,571912.37,Under maintenance
+AS0053,Electronic components asset 053,I0238,L02,D02,2025-03-07,630459.26,In service
+AS0054,Office stationery asset 054,I0237,L01,D03,2025-08-06,2828702.92,Under maintenance
+AS0055,Maintenance materials asset 055,I0349,L03,D03,2025-12-29,2565820.39,Retired
+AS0056,Safety equipment asset 056,I0101,L02,D01,2025-05-23,1904544.0,In service
+AS0057,Furniture asset 057,I0201,L01,D04,2025-03-10,1938957.63,Retired
+AS0058,Safety equipment asset 058,I0319,L05,D02,2025-09-02,2865214.8,In service
+AS0059,Laboratory consumables asset 059,I0376,L02,D05,2025-11-26,2224862.46,Under maintenance
+AS0060,Furniture asset 060,I0364,L05,D01,2025-03-09,674965.96,Retired
+AS0061,Scientific instruments asset 061,I0233,L05,D03,2025-05-09,259195.2,In service
+AS0062,Office stationery asset 062,I0427,L04,D03,2025-12-24,411369.89,In service
+AS0063,Maintenance materials asset 063,I0028,L02,D07,2025-11-13,1793641.19,Retired
+AS0064,Safety equipment asset 064,I0110,L01,D01,2025-11-09,2208494.4,In service
+AS0065,Scientific instruments asset 065,I0018,L05,D03,2025-04-30,1246842.71,In service
+AS0066,Scientific instruments asset 066,I0155,L02,D07,2025-12-21,2710003.4,Under maintenance
+AS0067,Electrical supplies asset 067,I0343,L05,D07,2025-08-11,1769451.97,In service
+AS0068,Electrical supplies asset 068,I0067,L03,D04,2025-01-03,619092.22,Retired
+AS0069,Computer equipment asset 069,I0448,L05,D08,2025-06-05,2064939.66,Under maintenance
+AS0070,Office stationery asset 070,I0055,L02,D05,2025-03-07,1760380.03,Under maintenance
+AS0071,Laboratory consumables asset 071,I0443,L02,D01,2025-12-11,302038.39,In service
+AS0072,Furniture asset 072,I0492,L01,D01,2025-05-05,80542.87,In service
+AS0073,General office supplies asset 073,I0100,L02,D02,2025-02-20,1146764.36,Retired
+AS0074,Computer equipment asset 074,I0009,L04,D08,2025-05-29,93722.17,In service
+AS0075,Safety equipment asset 075,I0029,L04,D04,2025-05-24,194281.85,In service
+AS0076,Electronic components asset 076,I0454,L02,D06,2025-05-06,2271142.23,In service
+AS0077,General office supplies asset 077,I0205,L05,D06,2025-10-23,1407997.14,In service
+AS0078,Laboratory consumables asset 078,I0314,L03,D08,2025-07-23,2160585.35,Under maintenance
+AS0079,Furniture asset 079,I0233,L03,D05,2025-11-04,35261.45,Under maintenance
+AS0080,General office supplies asset 080,I0181,L05,D08,2025-04-21,2573374.55,In service
+AS0081,Electrical supplies asset 081,I0213,L05,D01,2025-11-24,195269.99,In service
+AS0082,Maintenance materials asset 082,I0437,L02,D02,2025-08-21,2867922.36,In service
+AS0083,Scientific instruments asset 083,I0475,L04,D05,2025-07-30,2973057.12,In service
+AS0084,Safety equipment asset 084,I0117,L02,D06,2025-10-13,2850463.15,In service
+AS0085,Laboratory consumables asset 085,I0035,L03,D05,2025-07-28,1845816.2,In service
+AS0086,Office stationery asset 086,I0351,L05,D04,2025-09-28,2103149.25,In service
+AS0087,Maintenance materials asset 087,I0404,L01,D08,2025-01-12,2987660.27,In service
+AS0088,Safety equipment asset 088,I0271,L05,D06,2025-09-14,2506774.12,In service
+AS0089,Maintenance materials asset 089,I0019,L01,D03,2025-03-24,1031363.37,Retired
+AS0090,Furniture asset 090,I0490,L01,D02,2025-03-07,1528467.83,In service
+AS0091,General office supplies asset 091,I0381,L04,D03,2025-07-19,2068014.29,Under maintenance
+AS0092,Electronic components asset 092,I0212,L04,D08,2025-07-07,603221.58,In service
+AS0093,Laboratory consumables asset 093,I0133,L01,D03,2025-03-06,1051507.99,In service
+AS0094,Electrical supplies asset 094,I0198,L05,D04,2025-04-05,67937.42,Under maintenance
+AS0095,Safety equipment asset 095,I0357,L03,D04,2025-07-05,2690482.09,In service
+AS0096,Safety equipment asset 096,I0030,L04,D04,2025-06-03,686575.36,In service
+AS0097,Electronic components asset 097,I0392,L05,D04,2025-03-03,377020.42,Retired
+AS0098,Computer equipment asset 098,I0001,L04,D01,2025-07-09,569873.67,Retired
+AS0099,Electrical supplies asset 099,I0016,L02,D03,2025-09-29,1225263.02,In service
+AS0100,Electronic components asset 100,I0416,L05,D08,2025-09-21,2498988.28,In service
+AS0101,Electronic components asset 101,I0350,L03,D03,2025-06-27,2042599.26,In service
+AS0102,Computer equipment asset 102,I0233,L05,D01,2025-06-17,1492045.26,Retired
+AS0103,Safety equipment asset 103,I0401,L03,D06,2025-10-18,2202778.46,In service
+AS0104,Scientific instruments asset 104,I0102,L04,D07,2025-04-07,2642082.86,In service
+AS0105,Furniture asset 105,I0269,L04,D07,2025-07-29,205572.92,Under maintenance
+AS0106,General office supplies asset 106,I0370,L01,D01,2025-10-05,397069.65,Retired
+AS0107,Computer equipment asset 107,I0134,L01,D07,2025-05-20,2282337.27,Under maintenance
+AS0108,Computer equipment asset 108,I0426,L05,D02,2025-02-13,1833301.67,In service
+AS0109,Scientific instruments asset 109,I0338,L03,D08,2025-06-19,876332.94,In service
+AS0110,Furniture asset 110,I0001,L04,D03,2025-02-04,2289722.51,In service
+AS0111,Computer equipment asset 111,I0156,L02,D02,2025-06-23,1144295.44,In service
+AS0112,Electronic components asset 112,I0350,L04,D05,2025-12-14,1529129.37,Under maintenance
+AS0113,Furniture asset 113,I0258,L02,D06,2025-07-31,1557560.51,In service
+AS0114,General office supplies asset 114,I0273,L05,D05,2025-09-04,1553952.78,In service
+AS0115,Electronic components asset 115,I0032,L03,D04,2025-03-24,704882.2,Under maintenance
+AS0116,General office supplies asset 116,I0136,L01,D04,2025-12-20,943055.56,Retired
+AS0117,Computer equipment asset 117,I0090,L03,D07,2025-05-02,1822465.93,Retired
+AS0118,Computer equipment asset 118,I0154,L03,D07,2025-03-28,1018067.5,Under maintenance
+AS0119,Scientific instruments asset 119,I0367,L04,D01,2025-05-15,2922086.67,Retired
+AS0120,General office supplies asset 120,I0180,L03,D05,2025-09-01,1446328.54,In service
+AS0121,General office supplies asset 121,I0414,L01,D01,2025-07-18,1043422.89,In service
+AS0122,Electronic components asset 122,I0024,L04,D08,2025-02-26,1438426.1,Retired
+AS0123,Office stationery asset 123,I0445,L01,D02,2025-05-06,15404.98,Under maintenance
+AS0124,Electronic components asset 124,I0239,L01,D07,2025-05-27,378819.5,In service
+AS0125,Laboratory consumables asset 125,I0184,L01,D08,2025-02-10,2656437.74,Under maintenance
+AS0126,Office stationery asset 126,I0279,L05,D02,2025-03-23,531041.3,Under maintenance
+AS0127,Scientific instruments asset 127,I0197,L01,D04,2025-10-02,1185798.99,In service
+AS0128,Laboratory consumables asset 128,I0300,L05,D06,2025-06-02,898915.2,In service
+AS0129,Computer equipment asset 129,I0109,L02,D06,2025-10-08,300177.15,Under maintenance
+AS0130,Laboratory consumables asset 130,I0209,L05,D05,2025-05-26,2340580.56,In service
+AS0131,General office supplies asset 131,I0475,L04,D08,2025-09-13,379650.97,In service
+AS0132,Electrical supplies asset 132,I0091,L02,D02,2025-11-23,554796.48,In service
+AS0133,Scientific instruments asset 133,I0404,L03,D08,2025-12-30,1673416.08,Retired
+AS0134,General office supplies asset 134,I0456,L04,D07,2025-10-17,1227857.6,Retired
+AS0135,General office supplies asset 135,I0156,L02,D04,2025-11-17,2666345.94,In service
+AS0136,Office stationery asset 136,I0207,L03,D02,2025-10-21,1914191.45,In service
+AS0137,Laboratory consumables asset 137,I0285,L02,D03,2025-02-25,2620800.84,In service
+AS0138,Computer equipment asset 138,I0087,L01,D02,2025-06-19,1214860.14,Under maintenance
+AS0139,Electronic components asset 139,I0066,L01,D02,2025-05-18,1117588.65,In service
+AS0140,General office supplies asset 140,I0472,L04,D05,2025-10-23,2740079.8,Retired
+AS0141,General office supplies asset 141,I0309,L04,D04,2025-06-25,937865.88,In service
+AS0142,Laboratory consumables asset 142,I0077,L03,D07,2025-02-28,689844.6,Retired
+AS0143,Laboratory consumables asset 143,I0372,L04,D05,2025-08-01,2331040.87,In service
+AS0144,Safety equipment asset 144,I0493,L03,D01,2025-10-22,1586310.3,In service
+AS0145,Furniture asset 145,I0360,L05,D06,2025-07-03,308991.23,Under maintenance
+AS0146,Office stationery asset 146,I0352,L05,D01,2025-08-25,2258890.48,Under maintenance
+AS0147,Maintenance materials asset 147,I0198,L03,D02,2025-04-06,1428256.12,Under maintenance
+AS0148,Scientific instruments asset 148,I0467,L03,D04,2025-11-16,97454.8,Retired
+AS0149,Laboratory consumables asset 149,I0218,L04,D04,2025-11-07,2247391.73,Retired
+AS0150,Electrical supplies asset 150,I0301,L01,D02,2025-09-03,852120.31,In service
+AS0151,Safety equipment asset 151,I0295,L03,D07,2025-08-28,2540136.47,Retired
+AS0152,Office stationery asset 152,I0026,L02,D02,2025-05-30,400364.66,In service
+AS0153,Electrical supplies asset 153,I0445,L02,D06,2025-11-18,778808.45,Under maintenance
+AS0154,Computer equipment asset 154,I0202,L01,D02,2025-06-14,892626.96,In service
+AS0155,Scientific instruments asset 155,I0400,L01,D06,2025-08-19,1545403.35,Under maintenance
+AS0156,Electronic components asset 156,I0173,L05,D06,2025-05-06,825703.88,Under maintenance
+AS0157,Electrical supplies asset 157,I0190,L01,D03,2025-03-26,1424302.88,Retired
+AS0158,Electronic components asset 158,I0248,L01,D04,2025-12-12,763341.8,In service
+AS0159,Office stationery asset 159,I0300,L01,D08,2025-02-05,154097.59,In service
+AS0160,Furniture asset 160,I0195,L01,D03,2025-11-10,2426054.29,Under maintenance
+AS0161,Computer equipment asset 161,I0294,L01,D06,2025-04-08,709652.42,Retired
+AS0162,Laboratory consumables asset 162,I0266,L05,D07,2025-05-31,141111.84,Retired
+AS0163,Computer equipment asset 163,I0369,L05,D01,2025-06-26,2374636.73,Retired
+AS0164,General office supplies asset 164,I0459,L03,D06,2025-08-25,1668260.43,In service
+AS0165,General office supplies asset 165,I0031,L02,D01,2025-11-16,2682273.06,In service
+AS0166,Maintenance materials asset 166,I0054,L05,D01,2025-08-22,2268029.23,In service
+AS0167,Office stationery asset 167,I0301,L01,D06,2025-01-29,109080.97,In service
+AS0168,Laboratory consumables asset 168,I0275,L05,D03,2025-02-02,2287729.43,In service
+AS0169,Maintenance materials asset 169,I0234,L03,D06,2025-05-29,2031511.5,Under maintenance
+AS0170,Furniture asset 170,I0375,L02,D01,2025-04-21,293634.46,Retired
+AS0171,Scientific instruments asset 171,I0268,L03,D01,2025-06-09,347107.26,Under maintenance
+AS0172,Laboratory consumables asset 172,I0433,L02,D06,2025-03-01,2544972.97,Under maintenance
+AS0173,Electrical supplies asset 173,I0427,L03,D08,2025-01-30,2264744.66,Under maintenance
+AS0174,Laboratory consumables asset 174,I0016,L04,D01,2025-10-31,50559.65,Under maintenance
+AS0175,Electronic components asset 175,I0480,L05,D06,2025-09-23,1328886.53,In service
+AS0176,Furniture asset 176,I0300,L05,D02,2025-12-11,919428.88,Under maintenance
+AS0177,Computer equipment asset 177,I0020,L04,D08,2025-04-06,972422.36,Under maintenance
+AS0178,Furniture asset 178,I0102,L03,D04,2025-04-09,1156675.18,In service
+AS0179,Maintenance materials asset 179,I0438,L02,D02,2025-01-27,1306481.47,Retired
+AS0180,General office supplies asset 180,I0145,L03,D04,2025-01-01,1940128.95,In service
+AS0181,Safety equipment asset 181,I0440,L03,D06,2025-11-25,2299770.55,Under maintenance
+AS0182,Furniture asset 182,I0044,L03,D03,2025-09-17,2450961.27,In service
+AS0183,General office supplies asset 183,I0220,L04,D02,2025-12-11,1611398.27,Under maintenance
+AS0184,Maintenance materials asset 184,I0483,L05,D04,2025-12-24,2104374.85,Retired
+AS0185,Scientific instruments asset 185,I0025,L02,D06,2025-04-17,2262889.31,In service
+AS0186,Office stationery asset 186,I0366,L03,D07,2025-08-14,2403122.67,In service
+AS0187,Electrical supplies asset 187,I0227,L05,D02,2025-05-11,1459497.69,Retired
+AS0188,Electrical supplies asset 188,I0247,L01,D05,2025-03-02,1917532.09,Under maintenance
+AS0189,Laboratory consumables asset 189,I0014,L02,D03,2025-02-12,241004.88,In service
+AS0190,Safety equipment asset 190,I0159,L05,D06,2025-07-04,2462264.94,Retired
+AS0191,Furniture asset 191,I0225,L05,D05,2025-08-25,1091852.2,Under maintenance
+AS0192,Scientific instruments asset 192,I0180,L02,D06,2025-06-03,2961712.82,In service
+AS0193,Electronic components asset 193,I0263,L04,D02,2025-09-14,1636448.45,In service
+AS0194,Furniture asset 194,I0261,L04,D06,2025-11-15,1113320.39,In service
+AS0195,Office stationery asset 195,I0133,L03,D02,2025-05-08,1495970.04,In service
+AS0196,Scientific instruments asset 196,I0376,L02,D02,2025-12-14,633790.97,In service
+AS0197,General office supplies asset 197,I0393,L03,D02,2025-07-24,2194212.32,Retired
+AS0198,Maintenance materials asset 198,I0076,L01,D05,2025-09-28,284452.59,Under maintenance
+AS0199,Computer equipment asset 199,I0049,L05,D05,2025-09-24,1389607.26,Retired
+AS0200,Office stationery asset 200,I0184,L01,D01,2025-02-21,278104.42,Retired
+AS0201,Electronic components asset 201,I0369,L05,D04,2025-06-24,828641.41,Under maintenance
+AS0202,Office stationery asset 202,I0312,L05,D04,2025-12-10,707788.69,In service
+AS0203,Electronic components asset 203,I0423,L01,D01,2025-12-10,1955388.96,In service
+AS0204,Office stationery asset 204,I0463,L03,D05,2025-11-23,2882114.97,In service
+AS0205,Office stationery asset 205,I0266,L01,D04,2025-04-20,812438.62,In service
+AS0206,Office stationery asset 206,I0478,L02,D04,2025-09-12,2535574.38,Under maintenance
+AS0207,Computer equipment asset 207,I0346,L05,D04,2025-10-22,48934.22,Retired
+AS0208,Electronic components asset 208,I0476,L05,D08,2025-05-01,366857.92,In service
+AS0209,Laboratory consumables asset 209,I0134,L05,D02,2025-05-20,794513.96,In service
+AS0210,Electrical supplies asset 210,I0480,L01,D06,2025-03-22,1812503.4,Under maintenance
+AS0211,Laboratory consumables asset 211,I0413,L03,D04,2025-11-28,1129372.23,In service
+AS0212,Office stationery asset 212,I0333,L04,D02,2025-07-28,2009088.82,Retired
+AS0213,Maintenance materials asset 213,I0441,L03,D03,2025-01-02,1947690.65,In service
+AS0214,Electronic components asset 214,I0335,L03,D06,2025-09-26,1398981.82,In service
+AS0215,Scientific instruments asset 215,I0298,L02,D02,2025-01-24,333135.71,Under maintenance
+AS0216,Maintenance materials asset 216,I0300,L03,D04,2025-04-28,2580516.8,Under maintenance
+AS0217,Scientific instruments asset 217,I0368,L01,D06,2025-03-23,2115918.94,In service
+AS0218,Electrical supplies asset 218,I0179,L05,D06,2025-09-09,1600392.2,Under maintenance
+AS0219,Computer equipment asset 219,I0424,L02,D05,2025-01-13,1210906.69,Retired
+AS0220,Computer equipment asset 220,I0009,L04,D04,2025-06-12,976098.76,Retired
+AS0221,Computer equipment asset 221,I0452,L01,D06,2025-12-31,2430616.02,In service
+AS0222,Furniture asset 222,I0150,L04,D06,2025-12-14,1252274.22,Under maintenance
+AS0223,Electronic components asset 223,I0318,L05,D08,2025-07-24,413782.88,Under maintenance
+AS0224,Computer equipment asset 224,I0374,L03,D08,2025-05-16,2291746.07,Retired
+AS0225,Office stationery asset 225,I0056,L04,D02,2025-06-05,1633207.88,Retired
+AS0226,Electronic components asset 226,I0388,L01,D04,2025-07-04,2251865.95,Retired
+AS0227,Maintenance materials asset 227,I0257,L05,D06,2025-12-24,2441708.67,Under maintenance
+AS0228,Computer equipment asset 228,I0480,L01,D07,2025-06-25,586775.74,In service
+AS0229,General office supplies asset 229,I0042,L03,D05,2025-04-05,1501218.43,In service
+AS0230,Electronic components asset 230,I0202,L04,D03,2025-02-26,1990897.35,In service
+AS0231,Scientific instruments asset 231,I0395,L04,D05,2025-09-13,2608295.75,Under maintenance
+AS0232,Computer equipment asset 232,I0479,L01,D05,2025-10-07,2590527.12,In service
+AS0233,Furniture asset 233,I0498,L01,D08,2025-02-01,291044.96,Retired
+AS0234,Furniture asset 234,I0404,L05,D06,2025-05-18,2547031.65,Under maintenance
+AS0235,Electronic components asset 235,I0294,L03,D06,2025-11-22,1116818.19,Retired
+AS0236,Scientific instruments asset 236,I0311,L05,D08,2025-03-03,2901942.29,Under maintenance
+AS0237,Scientific instruments asset 237,I0335,L02,D01,2025-06-16,1776377.46,In service
+AS0238,Furniture asset 238,I0095,L01,D08,2025-08-16,1727447.14,Retired
+AS0239,Computer equipment asset 239,I0129,L03,D03,2025-07-26,1569458.4,Under maintenance
+AS0240,Laboratory consumables asset 240,I0211,L04,D01,2025-01-04,2393424.81,Under maintenance
+AS0241,Computer equipment asset 241,I0316,L04,D02,2025-02-15,481046.51,Retired
+AS0242,Laboratory consumables asset 242,I0325,L05,D01,2025-11-21,794751.56,Under maintenance
+AS0243,Office stationery asset 243,I0056,L02,D03,2025-04-17,2316775.68,In service
+AS0244,Scientific instruments asset 244,I0391,L05,D06,2025-09-06,1120351.63,Under maintenance
+AS0245,Furniture asset 245,I0174,L04,D04,2025-08-04,658347.31,Retired
+AS0246,Electrical supplies asset 246,I0125,L01,D01,2025-10-03,1348664.41,In service
+AS0247,Maintenance materials asset 247,I0313,L05,D01,2025-07-10,1982228.66,In service
+AS0248,General office supplies asset 248,I0060,L01,D03,2025-01-20,74298.45,In service
+AS0249,General office supplies asset 249,I0417,L02,D02,2025-03-13,146738.34,In service
+AS0250,Scientific instruments asset 250,I0389,L01,D07,2025-11-06,790919.56,Under maintenance
+AS0251,Electronic components asset 251,I0426,L02,D02,2025-11-13,344525.83,In service
+AS0252,Scientific instruments asset 252,I0480,L04,D02,2025-07-24,313186.07,In service
+AS0253,General office supplies asset 253,I0071,L02,D05,2025-07-24,265927.37,In service
+AS0254,Electronic components asset 254,I0071,L02,D07,2025-09-20,1467996.32,Retired
+AS0255,Electrical supplies asset 255,I0329,L03,D06,2025-03-26,415361.88,Retired
+AS0256,General office supplies asset 256,I0079,L04,D06,2025-06-29,2914669.27,In service
+AS0257,Scientific instruments asset 257,I0323,L04,D07,2025-10-05,744831.76,In service
+AS0258,Safety equipment asset 258,I0324,L03,D08,2025-10-29,2220424.05,Retired
+AS0259,Electrical supplies asset 259,I0364,L01,D02,2025-10-25,2875641.11,In service
+AS0260,Laboratory consumables asset 260,I0177,L01,D06,2025-05-30,76234.07,Retired
+AS0261,Office stationery asset 261,I0453,L02,D07,2025-07-02,1084161.95,Under maintenance
+AS0262,Furniture asset 262,I0352,L05,D08,2025-10-19,1680884.33,In service
+AS0263,Maintenance materials asset 263,I0129,L03,D04,2025-05-08,2305429.31,Under maintenance
+AS0264,General office supplies asset 264,I0118,L01,D04,2025-01-23,1355268.29,In service
+AS0265,General office supplies asset 265,I0257,L05,D06,2025-01-04,2826835.39,Under maintenance
+AS0266,Laboratory consumables asset 266,I0377,L01,D06,2025-05-22,1069597.07,Under maintenance
+AS0267,General office supplies asset 267,I0141,L02,D06,2025-11-09,351162.83,In service
+AS0268,Scientific instruments asset 268,I0132,L01,D08,2025-05-24,1395868.0,Retired
+AS0269,Computer equipment asset 269,I0005,L01,D08,2025-08-26,440445.02,Under maintenance
+AS0270,Electronic components asset 270,I0354,L04,D04,2025-11-10,374135.61,In service
+AS0271,Safety equipment asset 271,I0162,L05,D02,2025-04-06,1216197.62,In service
+AS0272,Electrical supplies asset 272,I0004,L02,D01,2025-04-24,2578968.99,In service
+AS0273,Office stationery asset 273,I0138,L04,D01,2025-09-23,2466381.03,In service
+AS0274,Electrical supplies asset 274,I0164,L04,D02,2025-08-14,856848.49,Retired
+AS0275,Scientific instruments asset 275,I0293,L04,D08,2025-05-14,1280495.54,In service
+AS0276,Safety equipment asset 276,I0205,L03,D08,2025-04-18,998218.33,Under maintenance
+AS0277,Safety equipment asset 277,I0245,L03,D06,2025-06-23,1265840.8,Retired
+AS0278,Electrical supplies asset 278,I0240,L04,D02,2025-06-26,864768.92,In service
+AS0279,Laboratory consumables asset 279,I0051,L02,D06,2025-10-07,1957060.59,In service
+AS0280,Furniture asset 280,I0011,L04,D03,2025-04-30,944220.77,In service
+AS0281,Office stationery asset 281,I0221,L03,D07,2025-04-30,1273227.54,In service
+AS0282,Computer equipment asset 282,I0197,L05,D01,2025-06-01,2913678.29,Under maintenance
+AS0283,General office supplies asset 283,I0383,L03,D05,2025-02-13,1399408.16,Retired
+AS0284,Maintenance materials asset 284,I0164,L04,D02,2025-10-09,2601526.74,Retired
+AS0285,Office stationery asset 285,I0159,L01,D04,2025-03-27,2479995.7,Retired
+AS0286,Electronic components asset 286,I0053,L05,D02,2025-09-10,381504.19,Retired
+AS0287,Safety equipment asset 287,I0061,L02,D04,2025-04-21,2223820.99,Retired
+AS0288,Furniture asset 288,I0035,L02,D05,2025-05-30,37035.64,In service
+AS0289,Maintenance materials asset 289,I0169,L02,D08,2025-08-04,1950294.15,Retired
+AS0290,Maintenance materials asset 290,I0471,L03,D08,2025-10-15,997855.93,Under maintenance
+AS0291,Maintenance materials asset 291,I0493,L05,D07,2025-10-12,2875356.5,Under maintenance
+AS0292,Office stationery asset 292,I0401,L04,D04,2025-12-04,2112093.55,In service
+AS0293,Furniture asset 293,I0260,L03,D02,2025-08-04,2325942.32,Under maintenance
+AS0294,Laboratory consumables asset 294,I0425,L04,D08,2025-10-09,1955459.91,In service
+AS0295,Office stationery asset 295,I0027,L03,D03,2025-12-01,1624189.62,Under maintenance
+AS0296,Furniture asset 296,I0164,L02,D07,2025-06-13,1829593.49,In service
+AS0297,Office stationery asset 297,I0178,L04,D07,2025-04-18,148370.32,In service
+AS0298,Laboratory consumables asset 298,I0001,L05,D05,2025-02-28,1505766.63,In service
+AS0299,Scientific instruments asset 299,I0180,L01,D01,2025-01-07,647975.9,In service
+AS0300,Maintenance materials asset 300,I0355,L02,D04,2025-06-03,52542.48,In service
