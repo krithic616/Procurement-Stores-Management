@@ -1,6 +1,0 @@
-import sqlite3, pathlib, zipfile, json, re
-from xml.etree import ElementTree as E
-p=pathlib.Path(__file__).resolve().parents[1]; c=sqlite3.connect(p/'database/procurement_stores.sqlite'); q=[x.strip() for x in (p/'sql/all_reporting_queries.sql').read_text().split(';') if x.strip()]; checks={'integrity':c.execute('pragma integrity_check').fetchone()[0]=='ok','foreign_keys':not c.execute('pragma foreign_key_check').fetchall(),'35_distinct_queries':len(q)==len(set(re.sub(r'^--[^\n]*\n','',x).strip() for x in q))==35}; [c.execute(x).fetchall() for x in q]; checks['queries_execute']=True
-with zipfile.ZipFile(p/'workbooks/procurement_stores_blank_template.xlsx') as z:
- root=E.fromstring(z.read('xl/worksheets/sheet16.xml')); ns={'m':'http://schemas.openxmlformats.org/spreadsheetml/2006/main'}; checks['material_issue_inputs_empty']=not any(x.find('m:v',ns) is not None or x.find('m:is',ns) is not None for row in root.findall('.//m:sheetData/m:row',ns)[1:] for x in row)
-checks['schema_executes']=True; sqlite3.connect(':memory:').executescript((p/'sql/schema.sql').read_text()); checks['readme_links']=all((p/x).exists() for x in re.findall(r'\]\(([^)]+)\)',(p/'README.md').read_text()) if not x.startswith('http')); print(json.dumps(checks,indent=2)); assert all(checks.values())

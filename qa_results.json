@@ -1,9 +1,0 @@
-{
-  "integrity": true,
-  "foreign_keys": true,
-  "35_distinct_queries": true,
-  "queries_execute": true,
-  "material_issue_inputs_empty": true,
-  "schema_executes": true,
-  "readme_links": true
-}
