@@ -1,0 +1,501 @@
+﻿item_id,item_name,category,uom,reorder_level,unit_cost_inr,department_id,location_id
+I0001,Scientific instrument 001,Scientific instruments,Pack,23,127557.23,D07,L03
+I0002,Laboratory consumable 002,Laboratory consumables,Metre,28,40536.53,D04,L03
+I0003,Computer equipment 003,Computer equipment,Metre,15,37293.57,D05,L03
+I0004,Electronic component 004,Electronic components,Set,26,41386.29,D05,L03
+I0005,Office stationery 005,Office stationery,Box,23,37849.91,D03,L04
+I0006,Furniture 006,Furniture,Each,16,144757.23,D02,L01
+I0007,Maintenance material 007,Maintenance materials,Box,27,34875.08,D05,L03
+I0008,Safety equipment 008,Safety equipment,Metre,24,123568.11,D08,L01
+I0009,Electrical supplie 009,Electrical supplies,Set,14,127487.36,D04,L05
+I0010,General office supplie 010,General office supplies,Metre,13,143718.98,D04,L05
+I0011,Scientific instrument 011,Scientific instruments,Box,11,165663.7,D08,L05
+I0012,Laboratory consumable 012,Laboratory consumables,Pack,19,92382.67,D03,L03
+I0013,Computer equipment 013,Computer equipment,Box,16,99815.4,D04,L02
+I0014,Electronic component 014,Electronic components,Pack,35,65860.62,D06,L04
+I0015,Office stationery 015,Office stationery,Box,35,79232.27,D02,L02
+I0016,Furniture 016,Furniture,Each,16,73474.71,D03,L05
+I0017,Maintenance material 017,Maintenance materials,Set,27,36126.83,D05,L04
+I0018,Safety equipment 018,Safety equipment,Set,28,26736.85,D07,L03
+I0019,Electrical supplie 019,Electrical supplies,Pack,22,137142.62,D02,L05
+I0020,General office supplie 020,General office supplies,Box,34,107930.0,D08,L01
+I0021,Scientific instrument 021,Scientific instruments,Box,28,66309.62,D07,L01
+I0022,Laboratory consumable 022,Laboratory consumables,Metre,12,32810.7,D01,L04
+I0023,Computer equipment 023,Computer equipment,Pack,23,105998.29,D06,L04
+I0024,Electronic component 024,Electronic components,Box,31,161063.91,D01,L05
+I0025,Office stationery 025,Office stationery,Metre,8,132582.05,D08,L02
+I0026,Furniture 026,Furniture,Pack,7,22579.63,D01,L03
+I0027,Maintenance material 027,Maintenance materials,Metre,22,32470.69,D03,L04
+I0028,Safety equipment 028,Safety equipment,Box,22,23990.16,D06,L05
+I0029,Electrical supplie 029,Electrical supplies,Metre,32,107094.6,D03,L03
+I0030,General office supplie 030,General office supplies,Metre,30,143348.38,D05,L02
+I0031,Scientific instrument 031,Scientific instruments,Box,11,7288.14,D08,L01
+I0032,Laboratory consumable 032,Laboratory consumables,Each,27,40045.07,D08,L02
+I0033,Computer equipment 033,Computer equipment,Box,12,179837.9,D02,L01
+I0034,Electronic component 034,Electronic components,Metre,30,162024.5,D02,L05
+I0035,Office stationery 035,Office stationery,Metre,4,63256.39,D04,L02
+I0036,Furniture 036,Furniture,Set,9,63538.57,D01,L05
+I0037,Maintenance material 037,Maintenance materials,Each,12,120245.5,D08,L02
+I0038,Safety equipment 038,Safety equipment,Each,19,168660.83,D05,L02
+I0039,Electrical supplie 039,Electrical supplies,Metre,23,112435.32,D06,L01
+I0040,General office supplie 040,General office supplies,Each,27,42253.64,D04,L01
+I0041,Scientific instrument 041,Scientific instruments,Each,22,107324.58,D06,L02
+I0042,Laboratory consumable 042,Laboratory consumables,Pack,33,143228.09,D04,L05
+I0043,Computer equipment 043,Computer equipment,Set,28,148456.98,D02,L01
+I0044,Electronic component 044,Electronic components,Box,22,41444.27,D01,L02
+I0045,Office stationery 045,Office stationery,Metre,33,21839.1,D07,L01
+I0046,Furniture 046,Furniture,Metre,26,151389.46,D04,L05
+I0047,Maintenance material 047,Maintenance materials,Set,14,150400.63,D08,L03
+I0048,Safety equipment 048,Safety equipment,Box,34,53947.42,D07,L01
+I0049,Electrical supplie 049,Electrical supplies,Pack,6,19819.22,D02,L02
+I0050,General office supplie 050,General office supplies,Set,8,41239.23,D06,L05
+I0051,Scientific instrument 051,Scientific instruments,Set,18,123129.27,D02,L01
+I0052,Laboratory consumable 052,Laboratory consumables,Set,32,122937.55,D07,L03
+I0053,Computer equipment 053,Computer equipment,Metre,4,166352.37,D07,L04
+I0054,Electronic component 054,Electronic components,Metre,14,49862.19,D04,L02
+I0055,Office stationery 055,Office stationery,Set,11,103725.38,D08,L04
+I0056,Furniture 056,Furniture,Each,11,74028.44,D01,L02
+I0057,Maintenance material 057,Maintenance materials,Metre,15,65650.72,D04,L01
+I0058,Safety equipment 058,Safety equipment,Each,7,94405.47,D07,L04
+I0059,Electrical supplie 059,Electrical supplies,Set,9,7729.16,D02,L01
+I0060,General office supplie 060,General office supplies,Set,30,119758.26,D07,L01
+I0061,Scientific instrument 061,Scientific instruments,Each,4,107010.54,D04,L04
+I0062,Laboratory consumable 062,Laboratory consumables,Set,30,21977.36,D06,L02
+I0063,Computer equipment 063,Computer equipment,Set,19,177284.72,D03,L05
+I0064,Electronic component 064,Electronic components,Set,31,161105.19,D01,L03
+I0065,Office stationery 065,Office stationery,Each,4,115611.92,D05,L03
+I0066,Furniture 066,Furniture,Each,25,43033.81,D07,L01
+I0067,Maintenance material 067,Maintenance materials,Set,13,14811.37,D01,L02
+I0068,Safety equipment 068,Safety equipment,Metre,13,100990.29,D04,L01
+I0069,Electrical supplie 069,Electrical supplies,Metre,26,95754.03,D08,L03
+I0070,General office supplie 070,General office supplies,Box,26,50160.85,D08,L04
+I0071,Scientific instrument 071,Scientific instruments,Metre,29,115168.06,D01,L04
+I0072,Laboratory consumable 072,Laboratory consumables,Set,24,107183.67,D03,L02
+I0073,Computer equipment 073,Computer equipment,Each,28,41940.42,D04,L02
+I0074,Electronic component 074,Electronic components,Each,27,24636.34,D04,L05
+I0075,Office stationery 075,Office stationery,Each,27,1806.28,D04,L03
+I0076,Furniture 076,Furniture,Set,7,53599.48,D04,L01
+I0077,Maintenance material 077,Maintenance materials,Pack,19,78248.26,D03,L03
+I0078,Safety equipment 078,Safety equipment,Box,20,62727.51,D06,L04
+I0079,Electrical supplie 079,Electrical supplies,Metre,9,25350.22,D03,L03
+I0080,General office supplie 080,General office supplies,Pack,34,141911.09,D07,L04
+I0081,Scientific instrument 081,Scientific instruments,Box,9,28983.81,D01,L04
+I0082,Laboratory consumable 082,Laboratory consumables,Pack,28,49485.46,D02,L03
+I0083,Computer equipment 083,Computer equipment,Box,18,24153.99,D07,L03
+I0084,Electronic component 084,Electronic components,Each,14,104966.98,D05,L04
+I0085,Office stationery 085,Office stationery,Metre,35,128118.2,D02,L03
+I0086,Furniture 086,Furniture,Box,5,25688.74,D08,L03
+I0087,Maintenance material 087,Maintenance materials,Set,23,172538.03,D01,L04
+I0088,Safety equipment 088,Safety equipment,Pack,18,112770.76,D07,L05
+I0089,Electrical supplie 089,Electrical supplies,Pack,7,54684.54,D04,L02
+I0090,General office supplie 090,General office supplies,Set,32,47179.14,D07,L05
+I0091,Scientific instrument 091,Scientific instruments,Set,21,130982.37,D08,L03
+I0092,Laboratory consumable 092,Laboratory consumables,Box,26,20183.68,D04,L05
+I0093,Computer equipment 093,Computer equipment,Set,23,130293.28,D07,L04
+I0094,Electronic component 094,Electronic components,Box,30,128322.54,D07,L01
+I0095,Office stationery 095,Office stationery,Metre,34,156824.81,D01,L04
+I0096,Furniture 096,Furniture,Metre,35,31784.59,D07,L04
+I0097,Maintenance material 097,Maintenance materials,Box,11,167660.91,D05,L02
+I0098,Safety equipment 098,Safety equipment,Metre,25,15448.47,D01,L03
+I0099,Electrical supplie 099,Electrical supplies,Pack,20,44969.29,D07,L03
+I0100,General office supplie 100,General office supplies,Set,26,72269.14,D02,L05
+I0101,Scientific instrument 101,Scientific instruments,Metre,22,55524.15,D06,L01
+I0102,Laboratory consumable 102,Laboratory consumables,Pack,29,151652.46,D03,L04
+I0103,Computer equipment 103,Computer equipment,Pack,14,90442.47,D05,L04
+I0104,Electronic component 104,Electronic components,Pack,32,7323.5,D02,L04
+I0105,Office stationery 105,Office stationery,Pack,4,118149.6,D02,L04
+I0106,Furniture 106,Furniture,Metre,6,77074.46,D02,L05
+I0107,Maintenance material 107,Maintenance materials,Each,9,109627.28,D01,L03
+I0108,Safety equipment 108,Safety equipment,Box,34,87139.1,D04,L04
+I0109,Electrical supplie 109,Electrical supplies,Each,20,166011.85,D03,L03
+I0110,General office supplie 110,General office supplies,Set,29,175127.78,D06,L04
+I0111,Scientific instrument 111,Scientific instruments,Each,23,10882.73,D05,L04
+I0112,Laboratory consumable 112,Laboratory consumables,Metre,13,172068.26,D03,L05
+I0113,Computer equipment 113,Computer equipment,Pack,19,40773.28,D01,L02
+I0114,Electronic component 114,Electronic components,Pack,18,138204.42,D06,L01
+I0115,Office stationery 115,Office stationery,Metre,18,176920.14,D01,L04
+I0116,Furniture 116,Furniture,Set,19,76988.62,D05,L03
+I0117,Maintenance material 117,Maintenance materials,Metre,11,6841.4,D02,L05
+I0118,Safety equipment 118,Safety equipment,Each,27,87212.98,D03,L05
+I0119,Electrical supplie 119,Electrical supplies,Box,24,95463.83,D07,L02
+I0120,General office supplie 120,General office supplies,Pack,4,76882.13,D03,L04
+I0121,Scientific instrument 121,Scientific instruments,Box,8,168188.81,D02,L01
+I0122,Laboratory consumable 122,Laboratory consumables,Box,13,20480.28,D06,L02
+I0123,Computer equipment 123,Computer equipment,Metre,7,33254.27,D05,L02
+I0124,Electronic component 124,Electronic components,Pack,26,77043.67,D02,L03
+I0125,Office stationery 125,Office stationery,Set,27,155982.51,D02,L03
+I0126,Furniture 126,Furniture,Metre,26,67382.15,D06,L02
+I0127,Maintenance material 127,Maintenance materials,Each,17,147692.33,D03,L01
+I0128,Safety equipment 128,Safety equipment,Metre,22,160290.3,D04,L04
+I0129,Electrical supplie 129,Electrical supplies,Box,29,93536.21,D04,L05
+I0130,General office supplie 130,General office supplies,Each,13,3147.33,D08,L05
+I0131,Scientific instrument 131,Scientific instruments,Set,30,170412.77,D03,L03
+I0132,Laboratory consumable 132,Laboratory consumables,Pack,11,171245.24,D05,L03
+I0133,Computer equipment 133,Computer equipment,Each,33,77467.92,D06,L02
+I0134,Electronic component 134,Electronic components,Pack,25,77186.09,D08,L05
+I0135,Office stationery 135,Office stationery,Set,26,56143.28,D08,L01
+I0136,Furniture 136,Furniture,Box,14,2614.88,D06,L01
+I0137,Maintenance material 137,Maintenance materials,Box,7,155435.61,D01,L01
+I0138,Safety equipment 138,Safety equipment,Metre,28,18410.14,D01,L05
+I0139,Electrical supplie 139,Electrical supplies,Metre,12,174523.2,D05,L03
+I0140,General office supplie 140,General office supplies,Each,32,32574.0,D02,L02
+I0141,Scientific instrument 141,Scientific instruments,Box,8,139933.22,D06,L05
+I0142,Laboratory consumable 142,Laboratory consumables,Metre,9,15214.39,D08,L03
+I0143,Computer equipment 143,Computer equipment,Box,30,146723.62,D07,L05
+I0144,Electronic component 144,Electronic components,Pack,14,83834.71,D05,L01
+I0145,Office stationery 145,Office stationery,Box,6,138865.02,D03,L03
+I0146,Furniture 146,Furniture,Box,29,70177.73,D01,L01
+I0147,Maintenance material 147,Maintenance materials,Each,20,90178.89,D04,L05
+I0148,Safety equipment 148,Safety equipment,Pack,22,64188.8,D07,L03
+I0149,Electrical supplie 149,Electrical supplies,Pack,17,162679.16,D07,L03
+I0150,General office supplie 150,General office supplies,Box,14,49751.2,D01,L01
+I0151,Scientific instrument 151,Scientific instruments,Pack,22,171913.22,D05,L05
+I0152,Laboratory consumable 152,Laboratory consumables,Pack,12,102291.85,D03,L05
+I0153,Computer equipment 153,Computer equipment,Pack,30,70998.98,D04,L03
+I0154,Electronic component 154,Electronic components,Set,8,160540.5,D07,L02
+I0155,Office stationery 155,Office stationery,Box,30,132672.42,D01,L05
+I0156,Furniture 156,Furniture,Metre,21,40309.55,D08,L01
+I0157,Maintenance material 157,Maintenance materials,Box,13,160577.06,D03,L04
+I0158,Safety equipment 158,Safety equipment,Set,20,82806.42,D03,L04
+I0159,Electrical supplie 159,Electrical supplies,Pack,8,41830.51,D07,L01
+I0160,General office supplie 160,General office supplies,Each,11,3102.62,D07,L01
+I0161,Scientific instrument 161,Scientific instruments,Box,16,2259.06,D02,L02
+I0162,Laboratory consumable 162,Laboratory consumables,Metre,14,77565.86,D05,L01
+I0163,Computer equipment 163,Computer equipment,Set,8,133742.55,D03,L04
+I0164,Electronic component 164,Electronic components,Pack,13,97701.11,D05,L02
+I0165,Office stationery 165,Office stationery,Set,14,177846.31,D08,L04
+I0166,Furniture 166,Furniture,Set,32,172668.15,D02,L05
+I0167,Maintenance material 167,Maintenance materials,Box,17,48983.47,D04,L05
+I0168,Safety equipment 168,Safety equipment,Pack,30,7435.18,D05,L02
+I0169,Electrical supplie 169,Electrical supplies,Metre,35,141713.77,D06,L02
+I0170,General office supplie 170,General office supplies,Each,33,102062.42,D08,L02
+I0171,Scientific instrument 171,Scientific instruments,Set,29,43388.26,D05,L05
+I0172,Laboratory consumable 172,Laboratory consumables,Pack,16,104321.8,D07,L01
+I0173,Computer equipment 173,Computer equipment,Set,23,128087.08,D01,L03
+I0174,Electronic component 174,Electronic components,Pack,12,54793.64,D03,L03
+I0175,Office stationery 175,Office stationery,Each,23,62666.5,D04,L04
+I0176,Furniture 176,Furniture,Set,30,37530.33,D06,L02
+I0177,Maintenance material 177,Maintenance materials,Pack,4,106429.75,D04,L03
+I0178,Safety equipment 178,Safety equipment,Box,7,90138.45,D07,L02
+I0179,Electrical supplie 179,Electrical supplies,Set,12,78615.12,D06,L04
+I0180,General office supplie 180,General office supplies,Pack,13,37900.81,D07,L02
+I0181,Scientific instrument 181,Scientific instruments,Pack,32,8115.15,D04,L02
+I0182,Laboratory consumable 182,Laboratory consumables,Pack,13,158971.98,D01,L02
+I0183,Computer equipment 183,Computer equipment,Box,20,113374.24,D03,L03
+I0184,Electronic component 184,Electronic components,Pack,16,147302.64,D06,L01
+I0185,Office stationery 185,Office stationery,Box,18,40438.21,D07,L02
+I0186,Furniture 186,Furniture,Box,8,74186.22,D04,L03
+I0187,Maintenance material 187,Maintenance materials,Box,20,76979.0,D03,L01
+I0188,Safety equipment 188,Safety equipment,Box,33,143711.46,D08,L02
+I0189,Electrical supplie 189,Electrical supplies,Box,26,134063.64,D08,L05
+I0190,General office supplie 190,General office supplies,Pack,14,112129.4,D04,L01
+I0191,Scientific instrument 191,Scientific instruments,Pack,17,64784.23,D02,L04
+I0192,Laboratory consumable 192,Laboratory consumables,Box,30,176601.96,D03,L05
+I0193,Computer equipment 193,Computer equipment,Each,22,131828.59,D08,L01
+I0194,Electronic component 194,Electronic components,Set,20,18129.28,D04,L04
+I0195,Office stationery 195,Office stationery,Box,32,171028.62,D05,L04
+I0196,Furniture 196,Furniture,Metre,8,145430.21,D03,L02
+I0197,Maintenance material 197,Maintenance materials,Set,27,51634.05,D07,L04
+I0198,Safety equipment 198,Safety equipment,Pack,10,106885.24,D08,L01
+I0199,Electrical supplie 199,Electrical supplies,Metre,7,63556.08,D04,L01
+I0200,General office supplie 200,General office supplies,Pack,35,145813.61,D03,L03
+I0201,Scientific instrument 201,Scientific instruments,Set,22,30793.65,D03,L03
+I0202,Laboratory consumable 202,Laboratory consumables,Each,34,161559.23,D07,L03
+I0203,Computer equipment 203,Computer equipment,Metre,20,67063.99,D04,L04
+I0204,Electronic component 204,Electronic components,Each,25,143697.87,D05,L02
+I0205,Office stationery 205,Office stationery,Each,5,128588.09,D01,L02
+I0206,Furniture 206,Furniture,Each,34,52969.39,D01,L05
+I0207,Maintenance material 207,Maintenance materials,Set,22,91154.41,D01,L03
+I0208,Safety equipment 208,Safety equipment,Each,11,179166.36,D07,L02
+I0209,Electrical supplie 209,Electrical supplies,Each,4,163774.15,D08,L04
+I0210,General office supplie 210,General office supplies,Each,4,91385.33,D06,L01
+I0211,Scientific instrument 211,Scientific instruments,Each,12,143911.9,D06,L02
+I0212,Laboratory consumable 212,Laboratory consumables,Box,18,5132.44,D02,L05
+I0213,Computer equipment 213,Computer equipment,Pack,8,162025.05,D03,L04
+I0214,Electronic component 214,Electronic components,Metre,24,136454.11,D07,L04
+I0215,Office stationery 215,Office stationery,Metre,6,89484.93,D04,L04
+I0216,Furniture 216,Furniture,Metre,6,42008.31,D01,L03
+I0217,Maintenance material 217,Maintenance materials,Box,23,118464.38,D06,L03
+I0218,Safety equipment 218,Safety equipment,Box,28,58703.31,D07,L05
+I0219,Electrical supplie 219,Electrical supplies,Box,6,21831.57,D03,L05
+I0220,General office supplie 220,General office supplies,Metre,34,97633.04,D03,L04
+I0221,Scientific instrument 221,Scientific instruments,Each,9,160803.69,D02,L01
+I0222,Laboratory consumable 222,Laboratory consumables,Box,25,117959.1,D03,L05
+I0223,Computer equipment 223,Computer equipment,Box,14,158280.08,D01,L04
+I0224,Electronic component 224,Electronic components,Box,18,70777.29,D08,L01
+I0225,Office stationery 225,Office stationery,Box,25,134182.37,D02,L02
+I0226,Furniture 226,Furniture,Metre,35,127332.66,D06,L01
+I0227,Maintenance material 227,Maintenance materials,Box,21,7653.03,D01,L01
+I0228,Safety equipment 228,Safety equipment,Pack,8,48218.38,D01,L03
+I0229,Electrical supplie 229,Electrical supplies,Pack,30,151658.88,D03,L02
+I0230,General office supplie 230,General office supplies,Each,12,153664.94,D06,L05
+I0231,Scientific instrument 231,Scientific instruments,Metre,6,108116.21,D04,L03
+I0232,Laboratory consumable 232,Laboratory consumables,Pack,23,106273.86,D07,L01
+I0233,Computer equipment 233,Computer equipment,Box,17,2926.11,D07,L04
+I0234,Electronic component 234,Electronic components,Metre,35,113384.32,D08,L02
+I0235,Office stationery 235,Office stationery,Box,20,130374.84,D05,L04
+I0236,Furniture 236,Furniture,Pack,9,122214.89,D05,L01
+I0237,Maintenance material 237,Maintenance materials,Pack,15,30615.9,D04,L04
+I0238,Safety equipment 238,Safety equipment,Box,28,139027.34,D03,L05
+I0239,Electrical supplie 239,Electrical supplies,Each,21,124580.47,D04,L01
+I0240,General office supplie 240,General office supplies,Box,6,76167.99,D05,L01
+I0241,Scientific instrument 241,Scientific instruments,Each,24,60171.04,D08,L04
+I0242,Laboratory consumable 242,Laboratory consumables,Each,19,124299.42,D07,L04
+I0243,Computer equipment 243,Computer equipment,Box,20,179008.16,D03,L01
+I0244,Electronic component 244,Electronic components,Each,13,134930.62,D03,L05
+I0245,Office stationery 245,Office stationery,Box,26,116514.34,D03,L03
+I0246,Furniture 246,Furniture,Pack,32,67724.03,D07,L05
+I0247,Maintenance material 247,Maintenance materials,Box,10,179415.6,D02,L03
+I0248,Safety equipment 248,Safety equipment,Set,12,98968.01,D06,L04
+I0249,Electrical supplie 249,Electrical supplies,Pack,24,68443.14,D03,L01
+I0250,General office supplie 250,General office supplies,Pack,15,108884.91,D02,L05
+I0251,Scientific instrument 251,Scientific instruments,Metre,26,90826.38,D07,L01
+I0252,Laboratory consumable 252,Laboratory consumables,Metre,6,53881.14,D01,L05
+I0253,Computer equipment 253,Computer equipment,Metre,13,42319.64,D05,L05
+I0254,Electronic component 254,Electronic components,Each,20,84443.02,D03,L04
+I0255,Office stationery 255,Office stationery,Pack,14,159892.28,D06,L01
+I0256,Furniture 256,Furniture,Each,35,9167.86,D07,L04
+I0257,Maintenance material 257,Maintenance materials,Pack,35,67310.74,D05,L02
+I0258,Safety equipment 258,Safety equipment,Box,27,144927.26,D02,L05
+I0259,Electrical supplie 259,Electrical supplies,Each,13,66785.84,D01,L04
+I0260,General office supplie 260,General office supplies,Metre,18,67502.62,D03,L01
+I0261,Scientific instrument 261,Scientific instruments,Metre,19,73100.87,D03,L02
+I0262,Laboratory consumable 262,Laboratory consumables,Set,9,101202.86,D02,L04
+I0263,Computer equipment 263,Computer equipment,Metre,17,43923.2,D02,L01
+I0264,Electronic component 264,Electronic components,Pack,17,74161.97,D03,L05
+I0265,Office stationery 265,Office stationery,Set,24,177061.17,D08,L03
+I0266,Furniture 266,Furniture,Each,33,30739.75,D04,L03
+I0267,Maintenance material 267,Maintenance materials,Pack,4,93827.17,D01,L04
+I0268,Safety equipment 268,Safety equipment,Set,16,113388.1,D04,L03
+I0269,Electrical supplie 269,Electrical supplies,Set,10,83814.01,D02,L02
+I0270,General office supplie 270,General office supplies,Each,28,166944.11,D01,L02
+I0271,Scientific instrument 271,Scientific instruments,Box,20,142976.52,D02,L01
+I0272,Laboratory consumable 272,Laboratory consumables,Box,33,127509.1,D07,L05
+I0273,Computer equipment 273,Computer equipment,Set,21,167316.48,D05,L03
+I0274,Electronic component 274,Electronic components,Metre,18,163748.64,D08,L02
+I0275,Office stationery 275,Office stationery,Metre,29,63359.28,D07,L05
+I0276,Furniture 276,Furniture,Pack,35,34901.94,D04,L05
+I0277,Maintenance material 277,Maintenance materials,Each,34,106280.5,D07,L03
+I0278,Safety equipment 278,Safety equipment,Metre,27,151210.73,D08,L05
+I0279,Electrical supplie 279,Electrical supplies,Set,27,49869.49,D04,L01
+I0280,General office supplie 280,General office supplies,Set,5,12885.39,D06,L04
+I0281,Scientific instrument 281,Scientific instruments,Pack,20,23958.75,D03,L02
+I0282,Laboratory consumable 282,Laboratory consumables,Pack,4,10945.96,D07,L05
+I0283,Computer equipment 283,Computer equipment,Metre,27,100854.8,D01,L04
+I0284,Electronic component 284,Electronic components,Metre,18,21571.11,D07,L03
+I0285,Office stationery 285,Office stationery,Set,8,20470.48,D07,L05
+I0286,Furniture 286,Furniture,Metre,10,69815.55,D02,L02
+I0287,Maintenance material 287,Maintenance materials,Box,20,17921.24,D01,L01
+I0288,Safety equipment 288,Safety equipment,Each,20,14079.99,D05,L03
+I0289,Electrical supplie 289,Electrical supplies,Set,25,38760.57,D07,L04
+I0290,General office supplie 290,General office supplies,Box,10,179731.34,D05,L04
+I0291,Scientific instrument 291,Scientific instruments,Metre,16,140880.16,D08,L01
+I0292,Laboratory consumable 292,Laboratory consumables,Metre,9,164149.15,D05,L04
+I0293,Computer equipment 293,Computer equipment,Pack,24,23999.4,D01,L03
+I0294,Electronic component 294,Electronic components,Set,25,86936.26,D08,L04
+I0295,Office stationery 295,Office stationery,Box,19,3197.83,D04,L01
+I0296,Furniture 296,Furniture,Each,23,12268.63,D02,L04
+I0297,Maintenance material 297,Maintenance materials,Metre,14,54026.67,D07,L05
+I0298,Safety equipment 298,Safety equipment,Metre,31,64092.06,D05,L03
+I0299,Electrical supplie 299,Electrical supplies,Set,11,165912.23,D03,L02
+I0300,General office supplie 300,General office supplies,Metre,16,86353.84,D03,L03
+I0301,Scientific instrument 301,Scientific instruments,Metre,17,27912.07,D08,L03
+I0302,Laboratory consumable 302,Laboratory consumables,Pack,23,120968.53,D02,L04
+I0303,Computer equipment 303,Computer equipment,Set,7,138407.5,D08,L03
+I0304,Electronic component 304,Electronic components,Pack,16,73202.72,D06,L01
+I0305,Office stationery 305,Office stationery,Set,14,119425.93,D03,L03
+I0306,Furniture 306,Furniture,Metre,14,81429.47,D02,L03
+I0307,Maintenance material 307,Maintenance materials,Metre,20,170714.03,D07,L02
+I0308,Safety equipment 308,Safety equipment,Pack,23,19062.68,D07,L05
+I0309,Electrical supplie 309,Electrical supplies,Each,31,156209.75,D02,L02
+I0310,General office supplie 310,General office supplies,Metre,30,129283.95,D01,L01
+I0311,Scientific instrument 311,Scientific instruments,Set,7,8028.83,D05,L05
+I0312,Laboratory consumable 312,Laboratory consumables,Set,26,13321.84,D08,L04
+I0313,Computer equipment 313,Computer equipment,Metre,34,31252.2,D04,L05
+I0314,Electronic component 314,Electronic components,Each,23,61042.68,D07,L05
+I0315,Office stationery 315,Office stationery,Pack,19,171891.02,D05,L01
+I0316,Furniture 316,Furniture,Set,22,131253.98,D07,L02
+I0317,Maintenance material 317,Maintenance materials,Each,32,101566.59,D04,L05
+I0318,Safety equipment 318,Safety equipment,Each,31,121854.4,D01,L05
+I0319,Electrical supplie 319,Electrical supplies,Set,16,179970.59,D02,L02
+I0320,General office supplie 320,General office supplies,Each,22,18558.16,D04,L05
+I0321,Scientific instrument 321,Scientific instruments,Each,14,96816.03,D01,L01
+I0322,Laboratory consumable 322,Laboratory consumables,Box,16,174660.08,D06,L05
+I0323,Computer equipment 323,Computer equipment,Box,35,162128.82,D06,L05
+I0324,Electronic component 324,Electronic components,Set,22,15822.52,D04,L02
+I0325,Office stationery 325,Office stationery,Metre,22,94668.46,D02,L05
+I0326,Furniture 326,Furniture,Pack,32,145224.23,D05,L03
+I0327,Maintenance material 327,Maintenance materials,Each,18,134209.33,D02,L02
+I0328,Safety equipment 328,Safety equipment,Metre,17,71748.25,D01,L01
+I0329,Electrical supplie 329,Electrical supplies,Each,10,109042.69,D07,L03
+I0330,General office supplie 330,General office supplies,Pack,20,62771.18,D06,L01
+I0331,Scientific instrument 331,Scientific instruments,Pack,24,43081.98,D03,L04
+I0332,Laboratory consumable 332,Laboratory consumables,Metre,4,9295.14,D03,L01
+I0333,Computer equipment 333,Computer equipment,Each,6,173321.91,D01,L03
+I0334,Electronic component 334,Electronic components,Pack,32,179493.13,D07,L04
+I0335,Office stationery 335,Office stationery,Box,12,105696.09,D01,L03
+I0336,Furniture 336,Furniture,Pack,9,33512.44,D07,L05
+I0337,Maintenance material 337,Maintenance materials,Box,34,36377.89,D03,L03
+I0338,Safety equipment 338,Safety equipment,Pack,23,3433.67,D03,L03
+I0339,Electrical supplie 339,Electrical supplies,Pack,14,162662.89,D05,L03
+I0340,General office supplie 340,General office supplies,Pack,6,172381.9,D03,L04
+I0341,Scientific instrument 341,Scientific instruments,Pack,4,155681.86,D08,L02
+I0342,Laboratory consumable 342,Laboratory consumables,Set,35,53349.25,D01,L04
+I0343,Computer equipment 343,Computer equipment,Pack,28,78774.25,D03,L04
+I0344,Electronic component 344,Electronic components,Each,5,82111.94,D07,L04
+I0345,Office stationery 345,Office stationery,Metre,28,136950.65,D03,L04
+I0346,Furniture 346,Furniture,Pack,6,16623.57,D05,L02
+I0347,Maintenance material 347,Maintenance materials,Metre,28,129775.77,D03,L04
+I0348,Safety equipment 348,Safety equipment,Set,24,97528.89,D01,L05
+I0349,Electrical supplie 349,Electrical supplies,Set,28,93629.61,D01,L01
+I0350,General office supplie 350,General office supplies,Pack,28,109908.94,D01,L01
+I0351,Scientific instrument 351,Scientific instruments,Metre,32,109103.62,D02,L02
+I0352,Laboratory consumable 352,Laboratory consumables,Each,29,68373.61,D05,L03
+I0353,Computer equipment 353,Computer equipment,Each,21,16197.77,D03,L01
+I0354,Electronic component 354,Electronic components,Box,8,160087.61,D04,L04
+I0355,Office stationery 355,Office stationery,Set,22,121916.68,D06,L01
+I0356,Furniture 356,Furniture,Set,10,48314.26,D05,L03
+I0357,Maintenance material 357,Maintenance materials,Each,19,91919.52,D04,L05
+I0358,Safety equipment 358,Safety equipment,Each,11,171398.53,D07,L05
+I0359,Electrical supplie 359,Electrical supplies,Pack,22,14096.13,D06,L05
+I0360,General office supplie 360,General office supplies,Pack,19,40375.98,D02,L04
+I0361,Scientific instrument 361,Scientific instruments,Each,8,47139.99,D05,L05
+I0362,Laboratory consumable 362,Laboratory consumables,Metre,18,110399.73,D03,L05
+I0363,Computer equipment 363,Computer equipment,Set,33,69016.4,D08,L01
+I0364,Electronic component 364,Electronic components,Each,13,42534.78,D01,L03
+I0365,Office stationery 365,Office stationery,Each,25,13642.34,D08,L01
+I0366,Furniture 366,Furniture,Each,15,158346.74,D08,L04
+I0367,Maintenance material 367,Maintenance materials,Each,4,34963.38,D03,L04
+I0368,Safety equipment 368,Safety equipment,Set,25,40871.21,D05,L03
+I0369,Electrical supplie 369,Electrical supplies,Box,33,103422.22,D04,L03
+I0370,General office supplie 370,General office supplies,Box,18,104551.02,D07,L02
+I0371,Scientific instrument 371,Scientific instruments,Box,11,108998.01,D06,L05
+I0372,Laboratory consumable 372,Laboratory consumables,Set,9,1794.86,D06,L05
+I0373,Computer equipment 373,Computer equipment,Box,14,141234.11,D01,L03
+I0374,Electronic component 374,Electronic components,Set,8,76519.77,D06,L04
+I0375,Office stationery 375,Office stationery,Box,24,108704.12,D05,L05
+I0376,Furniture 376,Furniture,Metre,26,146315.27,D07,L03
+I0377,Maintenance material 377,Maintenance materials,Set,20,179013.89,D01,L02
+I0378,Safety equipment 378,Safety equipment,Metre,10,33579.7,D01,L05
+I0379,Electrical supplie 379,Electrical supplies,Set,33,157395.47,D07,L03
+I0380,General office supplie 380,General office supplies,Pack,29,49203.81,D05,L04
+I0381,Scientific instrument 381,Scientific instruments,Set,34,4051.2,D02,L02
+I0382,Laboratory consumable 382,Laboratory consumables,Pack,27,115856.34,D07,L01
+I0383,Computer equipment 383,Computer equipment,Metre,8,153605.44,D05,L01
+I0384,Electronic component 384,Electronic components,Box,29,59187.4,D05,L05
+I0385,Office stationery 385,Office stationery,Pack,26,48392.69,D06,L04
+I0386,Furniture 386,Furniture,Box,12,21708.91,D04,L03
+I0387,Maintenance material 387,Maintenance materials,Set,4,124870.94,D08,L02
+I0388,Safety equipment 388,Safety equipment,Pack,32,91022.06,D03,L05
+I0389,Electrical supplie 389,Electrical supplies,Set,23,94376.44,D02,L01
+I0390,General office supplie 390,General office supplies,Set,27,173372.2,D08,L05
+I0391,Scientific instrument 391,Scientific instruments,Pack,23,5985.75,D05,L02
+I0392,Laboratory consumable 392,Laboratory consumables,Each,13,18078.07,D08,L05
+I0393,Computer equipment 393,Computer equipment,Set,29,110305.21,D07,L01
+I0394,Electronic component 394,Electronic components,Set,18,72467.2,D02,L02
+I0395,Office stationery 395,Office stationery,Each,9,143808.43,D01,L01
+I0396,Furniture 396,Furniture,Pack,11,63963.74,D01,L05
+I0397,Maintenance material 397,Maintenance materials,Each,5,117706.62,D06,L03
+I0398,Safety equipment 398,Safety equipment,Each,5,126532.56,D08,L05
+I0399,Electrical supplie 399,Electrical supplies,Each,15,14552.22,D06,L01
+I0400,General office supplie 400,General office supplies,Set,17,113065.12,D03,L03
+I0401,Scientific instrument 401,Scientific instruments,Pack,18,62940.55,D04,L02
+I0402,Laboratory consumable 402,Laboratory consumables,Each,12,85958.0,D03,L02
+I0403,Computer equipment 403,Computer equipment,Metre,15,30451.66,D02,L04
+I0404,Electronic component 404,Electronic components,Metre,32,112168.37,D03,L03
+I0405,Office stationery 405,Office stationery,Metre,32,18019.14,D07,L01
+I0406,Furniture 406,Furniture,Each,14,169001.71,D07,L05
+I0407,Maintenance material 407,Maintenance materials,Box,6,25449.91,D05,L05
+I0408,Safety equipment 408,Safety equipment,Metre,14,16006.45,D02,L03
+I0409,Electrical supplie 409,Electrical supplies,Set,23,56648.98,D05,L02
+I0410,General office supplie 410,General office supplies,Set,4,68057.3,D04,L01
+I0411,Scientific instrument 411,Scientific instruments,Pack,34,52372.79,D05,L03
+I0412,Laboratory consumable 412,Laboratory consumables,Box,31,121751.56,D08,L05
+I0413,Computer equipment 413,Computer equipment,Set,32,101815.93,D07,L03
+I0414,Electronic component 414,Electronic components,Set,30,133344.2,D05,L03
+I0415,Office stationery 415,Office stationery,Box,27,135148.59,D07,L03
+I0416,Furniture 416,Furniture,Box,17,92540.66,D07,L03
+I0417,Maintenance material 417,Maintenance materials,Set,4,96356.84,D01,L05
+I0418,Safety equipment 418,Safety equipment,Each,29,26419.65,D07,L02
+I0419,Electrical supplie 419,Electrical supplies,Pack,34,166095.87,D07,L01
+I0420,General office supplie 420,General office supplies,Set,12,7760.36,D04,L01
+I0421,Scientific instrument 421,Scientific instruments,Box,9,99103.33,D08,L05
+I0422,Laboratory consumable 422,Laboratory consumables,Pack,32,101683.35,D08,L01
+I0423,Computer equipment 423,Computer equipment,Box,10,97155.75,D06,L05
+I0424,Electronic component 424,Electronic components,Box,12,169046.78,D05,L02
+I0425,Office stationery 425,Office stationery,Box,6,73498.8,D02,L03
+I0426,Furniture 426,Furniture,Pack,21,137279.06,D05,L02
+I0427,Maintenance material 427,Maintenance materials,Pack,22,30633.72,D01,L01
+I0428,Safety equipment 428,Safety equipment,Each,35,76429.41,D06,L02
+I0429,Electrical supplie 429,Electrical supplies,Metre,8,73668.48,D04,L01
+I0430,General office supplie 430,General office supplies,Pack,21,146804.51,D07,L05
+I0431,Scientific instrument 431,Scientific instruments,Box,35,154710.78,D02,L03
+I0432,Laboratory consumable 432,Laboratory consumables,Set,6,136963.55,D03,L01
+I0433,Computer equipment 433,Computer equipment,Each,15,12278.41,D06,L01
+I0434,Electronic component 434,Electronic components,Box,22,156042.63,D08,L01
+I0435,Office stationery 435,Office stationery,Each,9,21706.4,D07,L04
+I0436,Furniture 436,Furniture,Metre,23,95646.42,D05,L01
+I0437,Maintenance material 437,Maintenance materials,Box,13,175228.3,D04,L02
+I0438,Safety equipment 438,Safety equipment,Box,13,30509.72,D08,L05
+I0439,Electrical supplie 439,Electrical supplies,Box,27,5210.2,D06,L05
+I0440,General office supplie 440,General office supplies,Pack,26,116743.67,D08,L05
+I0441,Scientific instrument 441,Scientific instruments,Set,10,151641.38,D06,L01
+I0442,Laboratory consumable 442,Laboratory consumables,Pack,5,88888.81,D06,L05
+I0443,Computer equipment 443,Computer equipment,Set,16,20896.84,D01,L01
+I0444,Electronic component 444,Electronic components,Pack,17,128164.38,D04,L01
+I0445,Office stationery 445,Office stationery,Set,12,90455.08,D07,L04
+I0446,Furniture 446,Furniture,Set,15,47185.32,D05,L03
+I0447,Maintenance material 447,Maintenance materials,Each,34,65133.64,D03,L04
+I0448,Safety equipment 448,Safety equipment,Set,20,72783.84,D02,L04
+I0449,Electrical supplie 449,Electrical supplies,Each,35,96002.01,D08,L04
+I0450,General office supplie 450,General office supplies,Metre,8,122120.32,D03,L04
+I0451,Scientific instrument 451,Scientific instruments,Box,27,25843.47,D02,L05
+I0452,Laboratory consumable 452,Laboratory consumables,Metre,29,163397.27,D04,L02
+I0453,Computer equipment 453,Computer equipment,Set,20,42400.99,D06,L02
+I0454,Electronic component 454,Electronic components,Metre,22,156260.02,D05,L04
+I0455,Office stationery 455,Office stationery,Set,27,124732.26,D06,L05
+I0456,Furniture 456,Furniture,Set,26,57747.7,D02,L03
+I0457,Maintenance material 457,Maintenance materials,Pack,24,859.39,D04,L04
+I0458,Safety equipment 458,Safety equipment,Box,18,49762.84,D01,L01
+I0459,Electrical supplie 459,Electrical supplies,Box,26,71356.11,D01,L05
+I0460,General office supplie 460,General office supplies,Pack,9,86719.92,D02,L03
+I0461,Scientific instrument 461,Scientific instruments,Set,27,9533.99,D02,L02
+I0462,Laboratory consumable 462,Laboratory consumables,Box,33,62903.1,D06,L04
+I0463,Computer equipment 463,Computer equipment,Pack,9,46500.96,D05,L02
+I0464,Electronic component 464,Electronic components,Pack,6,65869.59,D03,L02
+I0465,Office stationery 465,Office stationery,Each,20,148224.68,D05,L01
+I0466,Furniture 466,Furniture,Metre,18,131912.27,D06,L05
+I0467,Maintenance material 467,Maintenance materials,Pack,13,157864.87,D07,L02
+I0468,Safety equipment 468,Safety equipment,Each,26,28097.65,D05,L04
+I0469,Electrical supplie 469,Electrical supplies,Metre,25,20536.39,D08,L04
+I0470,General office supplie 470,General office supplies,Box,25,64226.96,D04,L04
+I0471,Scientific instrument 471,Scientific instruments,Set,26,104314.65,D06,L02
+I0472,Laboratory consumable 472,Laboratory consumables,Metre,35,18251.93,D03,L01
+I0473,Computer equipment 473,Computer equipment,Box,8,154820.89,D05,L05
+I0474,Electronic component 474,Electronic components,Set,10,26018.56,D03,L01
+I0475,Office stationery 475,Office stationery,Metre,22,49062.72,D02,L02
+I0476,Furniture 476,Furniture,Pack,12,63572.49,D02,L01
+I0477,Maintenance material 477,Maintenance materials,Box,32,34348.85,D04,L05
+I0478,Safety equipment 478,Safety equipment,Metre,5,173772.39,D04,L04
+I0479,Electrical supplie 479,Electrical supplies,Metre,24,100620.5,D03,L05
+I0480,General office supplie 480,General office supplies,Pack,21,30009.53,D03,L03
+I0481,Scientific instrument 481,Scientific instruments,Each,35,54870.7,D04,L05
+I0482,Laboratory consumable 482,Laboratory consumables,Set,31,132087.47,D07,L03
+I0483,Computer equipment 483,Computer equipment,Pack,5,102757.98,D06,L01
+I0484,Electronic component 484,Electronic components,Set,24,38509.19,D08,L04
+I0485,Office stationery 485,Office stationery,Each,4,141204.35,D01,L02
+I0486,Furniture 486,Furniture,Metre,23,156390.29,D06,L01
+I0487,Maintenance material 487,Maintenance materials,Each,15,79940.42,D05,L03
+I0488,Safety equipment 488,Safety equipment,Set,10,110405.22,D01,L02
+I0489,Electrical supplie 489,Electrical supplies,Set,27,114647.61,D03,L04
+I0490,General office supplie 490,General office supplies,Each,14,10052.35,D05,L04
+I0491,Scientific instrument 491,Scientific instruments,Metre,22,43177.09,D05,L03
+I0492,Laboratory consumable 492,Laboratory consumables,Pack,20,175018.46,D03,L02
+I0493,Computer equipment 493,Computer equipment,Box,24,37668.39,D08,L03
+I0494,Electronic component 494,Electronic components,Set,24,33089.55,D02,L04
+I0495,Office stationery 495,Office stationery,Pack,7,74739.28,D08,L03
+I0496,Furniture 496,Furniture,Each,13,169285.47,D02,L02
+I0497,Maintenance material 497,Maintenance materials,Pack,17,11797.03,D03,L04
+I0498,Safety equipment 498,Safety equipment,Metre,12,113067.25,D02,L02
+I0499,Electrical supplie 499,Electrical supplies,Set,23,109052.74,D05,L05
+I0500,General office supplie 500,General office supplies,Box,15,139714.4,D03,L01
