@@ -1,0 +1,1 @@
+SELECT d.department_id,d.annual_budget_inr,COALESCE(sum(l.quantity_ordered*l.unit_price_inr*(1+l.tax_rate)),0) ordered FROM departments d LEFT JOIN purchase_orders p USING(department_id) LEFT JOIN po_lines l USING(po_id) GROUP BY d.department_id;
